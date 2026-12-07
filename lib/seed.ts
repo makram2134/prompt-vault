@@ -1,8 +1,9 @@
 import type { PromptItem } from "./types";
 
 /**
- * 12 original sample prompts, written for this vault.
+ * 36 original sample prompts, written for this vault.
  * Each one is a ready-to-paste video prompt for an AI video tool.
+ * (12 original seeds + 24 new original prompts added 2026-12-07.)
  */
 export const SEED_PROMPTS: PromptItem[] = [
   {
@@ -148,5 +149,293 @@ export const SEED_PROMPTS: PromptItem[] = [
     tags: ["desert", "dunes", "sunrise", "aerial"],
     favorite: false,
     createdAt: 12,
+  },
+  {
+    id: "seed-13",
+    title: "Last Train Home",
+    category: "Cinematic",
+    tool: "Flow",
+    description: "A lone passenger on a night train, city lights streaking past the window.",
+    prompt:
+      "Interior of a night train, a lone passenger silhouetted against the window as city lights streak past in long glowing lines, rain on the glass, soft reflections of neon on her face. Slow lateral camera move, shallow focus, muted blues and warm amber, quiet piano mood, ends as the train slows into a station.",
+    tags: ["train", "night", "city lights", "moody"],
+    favorite: false,
+    createdAt: 13,
+  },
+  {
+    id: "seed-14",
+    title: "The Lighthouse Keeper",
+    category: "Cinematic",
+    tool: "Kling",
+    description: "A keeper climbs the spiral stairs as a storm rolls in over the sea.",
+    prompt:
+      "A lighthouse keeper in a heavy coat climbs a narrow spiral staircase, lantern light swinging, as a storm rolls in over the dark sea outside the small windows. Dramatic low angles, crashing waves heard below, salt spray on the glass, tense and heroic mood, ends on the great lamp flaring to life.",
+    tags: ["lighthouse", "storm", "sea", "drama"],
+    favorite: false,
+    createdAt: 14,
+  },
+  {
+    id: "seed-15",
+    title: "Paper Boat in the Rain",
+    category: "Cinematic",
+    tool: "Pika",
+    description: "A tiny paper boat sails a gutter stream through a rainy evening street.",
+    prompt:
+      "Low-angle macro shot of a small folded paper boat sailing down a rain-filled gutter, streetlights rippling in the water, raindrops making perfect rings around it. Gentle and hopeful mood, warm bokeh in the background, soft piano, the boat rounds a corner and keeps going.",
+    tags: ["paper boat", "rain", "macro", "hopeful"],
+    favorite: false,
+    createdAt: 15,
+  },
+  {
+    id: "seed-16",
+    title: "Street Cart Noodles",
+    category: "Food",
+    tool: "Seedance",
+    description: "Steam, chopsticks and chilli oil at a buzzing night-market noodle cart.",
+    prompt:
+      "Close-up at a night-market noodle cart, a vendor lifting a steaming tangle of noodles high with long chopsticks, chilli oil glistening, steam backlit by a warm hanging bulb, hands moving fast and sure. Handheld energy, sizzling wok sounds, rich reds and golds, hungry and alive.",
+    tags: ["noodles", "night market", "steam", "street food"],
+    favorite: false,
+    createdAt: 16,
+  },
+  {
+    id: "seed-17",
+    title: "The Berry Tart",
+    category: "Food",
+    tool: "Runway",
+    description: "A pastry chef placing the last berries on a glossy tart.",
+    prompt:
+      "Overhead shot in a bright patisserie kitchen, a pastry chef's hands placing fresh raspberries one by one onto a glossy custard tart, a final dusting of sugar falling like snow. Clean and precise, soft daylight, pastel tones, satisfying and elegant, ends on the finished tart turning slowly.",
+    tags: ["pastry", "berries", "tart", "elegant"],
+    favorite: false,
+    createdAt: 17,
+  },
+  {
+    id: "seed-18",
+    title: "Chai on a Rainy Morning",
+    category: "Food",
+    tool: "Any tool",
+    description: "Masala chai poured from high above, steam rising over a rainy window.",
+    prompt:
+      "A clay cup of masala chai being poured from high above in a thin amber stream, steam curling up against a rain-streaked window, monsoon light soft and grey outside, a plate of biscuits waiting beside it. Slow and cosy, warm browns and soft grey, gentle rain sound, pure comfort.",
+    tags: ["chai", "rain", "cosy", "morning"],
+    favorite: false,
+    createdAt: 18,
+  },
+  {
+    id: "seed-19",
+    title: "Penguins on the Ice",
+    category: "Animals",
+    tool: "Luma",
+    description: "A waddle of penguins crossing blue Antarctic ice at sunset.",
+    prompt:
+      "Wide shot of a line of emperor penguins waddling across blue Antarctic ice at sunset, long orange shadows behind them, a chick peeking from between two adults, distant icebergs glowing pink. Slow tracking shot, nature documentary warmth, playful and heartwarming.",
+    tags: ["penguins", "antarctica", "sunset", "wildlife"],
+    favorite: false,
+    createdAt: 19,
+  },
+  {
+    id: "seed-20",
+    title: "The Red Panda Nap",
+    category: "Animals",
+    tool: "Pika",
+    description: "A red panda asleep in a tree, tail curled around a branch.",
+    prompt:
+      "A red panda curled asleep on a mossy tree branch, rust-red fur glowing in dappled forest light, tail wrapped around the branch like a blanket, leaves drifting down slowly. Gentle slow zoom, soft and sleepy mood, birdsong in the distance, utterly peaceful.",
+    tags: ["red panda", "forest", "sleepy", "cute"],
+    favorite: false,
+    createdAt: 20,
+  },
+  {
+    id: "seed-21",
+    title: "Dolphins at Play",
+    category: "Animals",
+    tool: "Kling",
+    description: "Dolphins surfing the bow wave of a boat at sunrise.",
+    prompt:
+      "Underwater and surface shots of three dolphins surfing the bow wave of a small boat at sunrise, leaping through golden spray in perfect sync, turquoise water and warm light. Fast and joyful, dynamic camera following their arcs, sparkling water, pure freedom.",
+    tags: ["dolphins", "ocean", "sunrise", "playful"],
+    favorite: false,
+    createdAt: 21,
+  },
+  {
+    id: "seed-22",
+    title: "Cherry Blossoms in Kyoto",
+    category: "Nature",
+    tool: "Sora",
+    description: "Petals drifting over a stone path in an old Kyoto temple garden.",
+    prompt:
+      "Slow drifting shot through a Kyoto temple garden in full cherry blossom, pink petals falling like snow over a mossy stone path, a wooden pagoda rising through the branches, soft spring light. Dreamy and calm, gentle flute-like mood, petals settling on still pond water.",
+    tags: ["kyoto", "cherry blossom", "spring", "temple"],
+    favorite: false,
+    createdAt: 22,
+  },
+  {
+    id: "seed-23",
+    title: "Northern Lights Cabin",
+    category: "Nature",
+    tool: "Runway",
+    description: "Green aurora rippling over a tiny snowbound cabin.",
+    prompt:
+      "Wide night shot of a tiny wooden cabin with one warm glowing window, snow piled on its roof, while green aurora ripples across a star-filled sky above a frozen lake. Slow and majestic, deep blues and emerald greens, smoke curling from the chimney, silent wonder.",
+    tags: ["aurora", "cabin", "night", "snow"],
+    favorite: false,
+    createdAt: 23,
+  },
+  {
+    id: "seed-24",
+    title: "The Coral Garden",
+    category: "Nature",
+    tool: "Luma",
+    description: "A slow glide through a coral reef full of colour and small fish.",
+    prompt:
+      "Underwater glide through a coral garden, orange clownfish weaving between purple anemones, shafts of sunlight falling through clear blue water, a turtle passing slowly overhead. Calm and colourful, gentle current movement, serene ocean sounds, rich saturated blues.",
+    tags: ["coral", "reef", "underwater", "turtle"],
+    favorite: false,
+    createdAt: 24,
+  },
+  {
+    id: "seed-25",
+    title: "The Blacksmith's Forge",
+    category: "History",
+    tool: "Flow",
+    description: "Sparks flying as a medieval smith hammers a glowing blade.",
+    prompt:
+      "Inside a medieval forge, a blacksmith hammers a glowing orange blade on an anvil, sparks bursting with every strike, firelight flickering on soot-dark walls, bellows breathing in the corner. Powerful rhythmic motion, deep warm oranges against black, hammer and fire sounds, raw craft energy.",
+    tags: ["forge", "medieval", "craft", "fire"],
+    favorite: false,
+    createdAt: 25,
+  },
+  {
+    id: "seed-26",
+    title: "The Spice Route",
+    category: "History",
+    tool: "Seedance",
+    description: "A camel caravan crossing the desert with sacks of spice in 1400.",
+    prompt:
+      "A camel caravan crosses golden desert dunes in the year 1400, sacks of saffron and cinnamon swaying, traders in flowing robes, a distant oasis shimmering. Epic wide shots and close-ups of weathered hands and bright spices, warm desert palette, adventurous and grand.",
+    tags: ["caravan", "desert", "1400", "spice"],
+    favorite: false,
+    createdAt: 26,
+  },
+  {
+    id: "seed-27",
+    title: "Letters from the Front",
+    category: "History",
+    tool: "Kling",
+    description: "A soldier reads a letter by lantern light in a quiet trench at dusk.",
+    prompt:
+      "At dusk in a quiet trench, a young soldier reads a creased letter by lantern light, a small smile breaking through the tiredness, comrades resting behind him in soft shadow. Intimate and human, warm lantern glow against cold blue dusk, slow push-in on the letter, gentle and moving.",
+    tags: ["letter", "dusk", "lantern", "human story"],
+    favorite: false,
+    createdAt: 27,
+  },
+  {
+    id: "seed-28",
+    title: "Perfume Bottle Reveal",
+    category: "Product",
+    tool: "Seedance",
+    description: "A glass perfume bottle emerging from silk and soft light.",
+    prompt:
+      "A glass perfume bottle rises slowly from folds of ivory silk, catching a soft beam of light, tiny golden droplets suspended in the air around it, deep cream background. Luxurious slow motion, elegant and sensual, subtle sparkle, premium fragrance-ad look, no text.",
+    tags: ["perfume", "luxury", "silk", "reveal"],
+    favorite: false,
+    createdAt: 28,
+  },
+  {
+    id: "seed-29",
+    title: "Sneaker Splash",
+    category: "Product",
+    tool: "Runway",
+    description: "A bright sneaker landing in a puddle, water exploding in slow motion.",
+    prompt:
+      "A bright red sneaker lands in a shallow puddle, water exploding outward in a perfect slow-motion crown, droplets catching the sun, city street blurred behind. High-energy commercial cut, crisp and punchy, bold colour pop, ends frozen on the splash at its peak.",
+    tags: ["sneaker", "splash", "slow motion", "commercial"],
+    favorite: false,
+    createdAt: 29,
+  },
+  {
+    id: "seed-30",
+    title: "Coffee Bag Unboxing",
+    category: "Product",
+    tool: "Any tool",
+    description: "Fresh beans pouring from a craft coffee bag into a ceramic cup.",
+    prompt:
+      "Top-down shot of glossy roasted coffee beans pouring from a craft paper bag into a handmade ceramic cup, a few beans scattering on a wooden table, soft cafe window light. Warm and artisanal, rich browns, gentle pour sound, ends on steam rising from the cup.",
+    tags: ["coffee", "beans", "cafe", "artisanal"],
+    favorite: false,
+    createdAt: 30,
+  },
+  {
+    id: "seed-31",
+    title: "The Pigeon Photographer",
+    category: "Comedy",
+    tool: "Pika",
+    description: "A pigeon keeps photobombing a serious wedding shoot in the park.",
+    prompt:
+      "A wedding photographer lines up a serious portrait in a park, and the same bold pigeon keeps waddling into frame, tilting its head at the lens, until the couple bursts out laughing. Light and silly, quick cuts, sunny park, the pigeon gets the final close-up.",
+    tags: ["pigeon", "wedding", "photobomb", "silly"],
+    favorite: false,
+    createdAt: 31,
+  },
+  {
+    id: "seed-32",
+    title: "Grandma vs the Robot Vacuum",
+    category: "Comedy",
+    tool: "Flow",
+    description: "A grandma treats a robot vacuum like a runaway pet.",
+    prompt:
+      "A cheerful grandma chases a robot vacuum around her living room, scolding it like a naughty pet while it bumps gently into furniture and escapes under the sofa, her cat watching from a chair. Warm family comedy, bright home lighting, quick playful cuts, ends with her feeding it a biscuit.",
+    tags: ["grandma", "robot vacuum", "family", "comedy"],
+    favorite: false,
+    createdAt: 32,
+  },
+  {
+    id: "seed-33",
+    title: "The Overconfident Magician",
+    category: "Comedy",
+    tool: "Sora",
+    description: "A street magician's trick goes wrong in the funniest way.",
+    prompt:
+      "A very confident street magician waves his wand for a big reveal, and instead of a dove, a rubber chicken pops out, the crowd gasps, then roars with laughter, the magician bows like it was all planned. Bright street-fair energy, quick zoom on the chicken, pure slapstick joy.",
+    tags: ["magician", "street", "slapstick", "crowd"],
+    favorite: false,
+    createdAt: 33,
+  },
+  {
+    id: "seed-34",
+    title: "Marrakech at Dawn",
+    category: "Travel",
+    tool: "Kling",
+    description: "Rooftops, spices and first light over the old medina.",
+    prompt:
+      "Drone and walking shots through Marrakech at dawn, pink rooftops waking up, spice stalls opening with mounds of saffron and paprika, a baker sliding bread from a clay oven, Atlas Mountains hazy in the distance. Warm and exotic, golden first light, lively but peaceful.",
+    tags: ["marrakech", "dawn", "medina", "spices"],
+    favorite: false,
+    createdAt: 34,
+  },
+  {
+    id: "seed-35",
+    title: "Train Through the Alps",
+    category: "Travel",
+    tool: "Luma",
+    description: "A red train winding through snowy Alpine valleys and tunnels.",
+    prompt:
+      "A little red train winds through snowy Alpine valleys, crossing a stone viaduct, diving into a short tunnel and bursting back into bright sunlight, pine forests and frozen lakes below. Sweeping and joyful, crisp mountain air feel, epic scale, travel-dream energy.",
+    tags: ["train", "alps", "snow", "viaduct"],
+    favorite: false,
+    createdAt: 35,
+  },
+  {
+    id: "seed-36",
+    title: "Bali Rice Terraces",
+    category: "Travel",
+    tool: "Seedance",
+    description: "Morning mist lifting over green rice terraces in Bali.",
+    prompt:
+      "Slow aerial drift over Bali's green rice terraces at sunrise, morning mist lifting from the water-filled paddies, a farmer in a straw hat walking a narrow path, palm trees swaying. Peaceful and lush, soft golden light, gentle and dreamy, ends on the farmer waving at the camera.",
+    tags: ["bali", "rice terraces", "sunrise", "mist"],
+    favorite: false,
+    createdAt: 36,
   },
 ];
